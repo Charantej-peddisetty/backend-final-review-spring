@@ -1,0 +1,17 @@
+com\sloms\controller\AuthController$LoginResponse.class
+com\sloms\DataInitializer.class
+com\sloms\model\Student.class
+com\sloms\model\Assessment.class
+com\sloms\controller\ReportController.class
+com\sloms\repository\UserRepository.class
+com\sloms\controller\AuthController$LoginRequest.class
+com\sloms\SlomsApplication.class
+com\sloms\config\WebSecurityConfig$1.class
+com\sloms\controller\StudentController.class
+com\sloms\repository\AssessmentRepository.class
+com\sloms\model\User.class
+com\sloms\config\WebSecurityConfig.class
+com\sloms\controller\AuthController.class
+com\sloms\controller\AssessmentController.class
+com\sloms\controller\AdminController.class
+com\sloms\repository\StudentRepository.class
